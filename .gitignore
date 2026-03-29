@@ -1,0 +1,7 @@
+data/
+experiments/
+*.pth
+__pycache__/
+.venv/
+*.pyc
+*.bin
